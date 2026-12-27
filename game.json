@@ -1,0 +1,8 @@
+{
+  "title": "Tap the Dot",
+  "description": "A tiny game for checking that builds work. Tap the dot before you get bored.",
+  "instructions": "Tap or click the dot. It moves each time you hit it.",
+  "controls": [{ "key": "Click or tap", "action": "Hit the dot" }],
+  "display": "responsive",
+  "mobile": true
+}
