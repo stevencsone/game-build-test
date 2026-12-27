@@ -16,4 +16,3 @@ dot.addEventListener('click', () => {
 });
 
 move();
-this is not javascript {
