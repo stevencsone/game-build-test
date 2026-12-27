@@ -1,0 +1,12 @@
+{
+  "name": "tap-the-dot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prebuild": "node try-to-misbehave.js",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  }
+}
